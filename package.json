@@ -5,8 +5,8 @@
   "type": "module",
   "description": "ETF 最近30天最低價與 MaiCoin (MAX) BTC/TWD、ETH/TWD 即時行情追蹤（適用 Mac / iPhone，可一鍵部署 Vercel）",
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js",
+    "dev": "node scripts/dev-server.js",
+    "start": "node scripts/dev-server.js",
     "test": "node --test tests/*.test.js"
   },
   "engines": {

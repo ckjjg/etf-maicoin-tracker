@@ -3,12 +3,13 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import quotesHandler from './api/quotes.js';
-import searchHandler from './api/search.js';
-import cryptoHandler from './api/crypto.js';
+import quotesHandler from '../api/quotes.js';
+import searchHandler from '../api/search.js';
+import cryptoHandler from '../api/crypto.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const PUBLIC_DIR = path.join(__dirname, 'public');
+const ROOT_DIR = path.resolve(__dirname, '..');
+const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
 const PORT = Number(process.env.PORT) || 3000;
 
 const MIME_TYPES = {

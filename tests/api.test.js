@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { DEFAULT_ETFS, searchLocalCatalog } from '../lib/catalog.js';
 import { parseYahooChartResponse, searchStocks } from '../lib/yahoo.js';
 import { fetchMaiCoinCrypto, normalizeMaxPair } from '../lib/maicoin.js';
-import { createServer } from '../server.js';
+import { createServer } from '../scripts/dev-server.js';
 
 test('DEFAULT_ETFS contains all 11 original ETFs from user script', () => {
   const expectedSymbols = [
